@@ -1,0 +1,7 @@
+{
+  "name": "agy-task-menubar",
+  "displayName": "AGY Task Menubar",
+  "version": "1.0.0",
+  "description": "Zero-risk local macOS menu bar monitor highlighting active running and waiting-for-approval Antigravity tasks with vivid color pill badges.",
+  "author": "elvis"
+}

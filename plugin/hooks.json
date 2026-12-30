@@ -1,0 +1,57 @@
+{
+  "agy-task-menubar": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook SessionStart || printf '{}\\n'; else cat >/dev/null 2>&1 || true; printf '{}\\n'; fi",
+        "timeout": 3
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook PreInvocation || printf '{}\\n'; else cat >/dev/null 2>&1 || true; printf '{}\\n'; fi",
+        "timeout": 3
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook PostInvocation || printf '{}\\n'; else cat >/dev/null 2>&1 || true; printf '{}\\n'; fi",
+        "timeout": 3
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook PreToolUse || printf '{\"decision\":\"allow\"}\\n'; else cat >/dev/null 2>&1 || true; printf '{\"decision\":\"allow\"}\\n'; fi",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook PostToolUse || printf '{}\\n'; else cat >/dev/null 2>&1 || true; printf '{}\\n'; fi",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bin=\"${PLUGIN_ROOT:+$PLUGIN_ROOT/bin/agy-task-menubar}\"; [ -n \"$bin\" ] && [ -x \"$bin\" ] || bin=\"$HOME/.gemini/config/plugins/agy-task-menubar/bin/agy-task-menubar\"; if [ -x \"$bin\" ]; then \"$bin\" --hook Stop || printf '{\"decision\":\"\"}\\n'; else cat >/dev/null 2>&1 || true; printf '{\"decision\":\"\"}\\n'; fi",
+        "timeout": 3
+      }
+    ]
+  }
+}
